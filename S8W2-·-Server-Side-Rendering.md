@@ -21,3 +21,18 @@ Ik ben ervan overtuigd dat ik wat moois kan opzetten.
 
 ## Code-review
 > vrijdag 10 maart 2023
+
+Deze vrijdag hadden we als afsluiting van de week een code review. Omdat `Node` nog vrij onbekend water voor mij is, was het een uitgelegen kans om mijn product bloot te stellen voor feedback.
+
+Naast het ontvangen van Feedback had ik Danique uit Squad A geholpen haar data te fetchen. 
+Ik ontdekte dat het statement in haar code ontbrak:
+
+```js
+async function fetchJson(url, payload = {}) {
+	return await fetch(url, payload)
+		.then((response) => response.json())
+		.catch((error) => error);
+}
+```
+Deze code bevat een functie die je kunt gebruiken om JSON-gegevens op te halen van een bepaalde url.
+
