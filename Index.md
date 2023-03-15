@@ -14,6 +14,32 @@ Ook heb ik naast diverse schetsen een mobiel figma ontwerp gebouwd.
 
 ## Bouwen
 
+Voor het bouwen heb ik twee pagina's gebouwd voor de overzichtspagina en de detailpagina. 
+De overzichtspagina laad de boeken in op de volgende manier:
+
+```ejs
+	<section class="items">
+    <!-- Laad de resultaten in en genereert diverse articles met content -->
+		<% results.forEach(result => { %>
+		<article>
+          <!-- Laad de eerste afbeelding met een titel als alternatieve tekst -->
+			<img
+				src=" <%= result.coverimages %> "
+				alt="<%= result.titles %>"
+			/>
+      <!-- Laad de titel van het boek in -->
+			<h2><%= result.titles[0] %></h2>
+      <!-- Laad de schrijver van het boek in -->
+			<h3><%= result.authors[0] %></h3>
+			<div>
+        <!-- Genereert een link met unieke content van het boek in. -->
+        <a href="/book?resultIsbn<%= result.isbn %>">bekijk exemplaar</a>
+			</div>
+		</article>
+		<% }); %>
+	</section>
+```
+
 
 ## Integreren
 
