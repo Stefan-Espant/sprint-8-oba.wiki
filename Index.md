@@ -9,6 +9,14 @@ Hierin hadden we verschillende stukken layout in geplaatst die interessant waren
 
 ## Ontwerpen
 
+Voor het schetsen heb ik een aantal schetsen op mobiel gemaakt. 
+Het geeft al een goed beeld hoe de overzichtspagina eruit komt te zien. 
+
+<img width="540" alt="Schermafbeelding 2023-03-15 om 21 18 23" src="https://user-images.githubusercontent.com/89298385/225432428-64a519a4-9a92-4ba1-a40a-04e0d3c0a041.png">
+
+<img width="540" alt="Schermafbeelding 2023-03-15 om 21 18 31" src="https://user-images.githubusercontent.com/89298385/225432457-b0ba84d5-2edd-4ec5-a528-0eeefb9a5221.png">
+
+
 Ook heb ik naast diverse schetsen een mobiel figma ontwerp gebouwd.  
 [Figma mobiel ontwerp](https://www.figma.com/file/CqzWrwT7Gr8DsulpTsSZas/oba-mobiel-ontwerp?node-id=0%3A1&t=9TmFERxkYwxuJaEy-1)
 
