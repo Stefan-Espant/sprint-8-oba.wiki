@@ -17,7 +17,7 @@ Ook heb ik naast diverse schetsen een mobiel figma ontwerp gebouwd.
 Voor het bouwen heb ik twee pagina's gebouwd voor de overzichtspagina en de detailpagina. 
 De overzichtspagina laad de boeken in op de volgende manier:
 
-```ejs
+```html
 	<section class="items">
     <!-- Laad de resultaten in en genereert diverse articles met content -->
 		<% results.forEach(result => { %>
@@ -40,7 +40,48 @@ De overzichtspagina laad de boeken in op de volgende manier:
 	</section>
 ```
 
+De detailpagina laadt de informatie van een boek op de volgende manier in.
+
+```html
+	<section class="item-view">
+		<div>
+			<img src="<%= results[0].coverimages[1] %>" alt="" />
+		</div>
+		<div>
+			<h1><%= results[0].titles[0] %></h1>
+			<h2>Over het boek</h2>
+			<ul>
+				<li>Schrijver: <%= results[0].authors[0] %></li>
+				<li>ISBN: <%= results[0].isbn %></li>
+				<li>Uitgever: <%= results[0].publisher %></li>
+				<li>Genre: <%= results[0]['subject-topical'][2] %></li>
+				<li>Taal: <%= results[0].languages %></li>
+			</ul>
+			<h2>Samenvatting</h2>
+			<p><%= results[0].summaries[0] %></p>
+		</div>
+	</section>
+``` 
 
 ## Integreren
+Voor het integreren heb ik mijn site op Cyclic geüpload. 
 
 ## Testen
+Het testen heb ik `lighthouse` gebruikt om `performance` te testen en `accessibility`. Daaruit kwamen de volgende resutaten:
+
+![Schermafbeelding 2023-03-15 om 21 04 27](https://user-images.githubusercontent.com/89298385/225430413-9c3e32e6-4579-4657-ba37-a77073afa461.png)
+
+### Performance
+
+Performance lijkt wederom een resultaat van 100 te hebben. Het lijkt dat de data goed word ingeladen. Ik hoop dat de in de nabije toekomst duidelijk word waar de website op word getest als het gaat om performance.
+
+![Schermafbeelding 2023-03-15 om 21 04 33](https://user-images.githubusercontent.com/89298385/225430680-74001304-6f43-42a8-861a-fa32c9ae50a7.png)
+
+### Accessibility
+
+Toegankelijkheid heeft nog wat verbeteringen in het begin. Het gaat dan voornamelijk om interactieve elementen. 
+Zo hebben ze nog niet veel toegankelijke namen.
+
+![Schermafbeelding 2023-03-15 om 21 06 27](https://user-images.githubusercontent.com/89298385/225431314-65b7491c-a638-4918-af28-4e563781e93c.png)
+
+![Schermafbeelding 2023-03-15 om 21 06 32](https://user-images.githubusercontent.com/89298385/225431319-1d9e4539-8809-4f09-ab0b-4cc3b3c0b190.png)
