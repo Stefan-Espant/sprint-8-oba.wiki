@@ -16,9 +16,9 @@ Het geeft al een goed beeld hoe de overzichtspagina eruit komt te zien.
 
 <img width="540" alt="Schermafbeelding 2023-03-15 om 21 18 31" src="https://user-images.githubusercontent.com/89298385/225432457-b0ba84d5-2edd-4ec5-a528-0eeefb9a5221.png">
 
-Ook had ik een schets op gemaakt hoe de details van een enkel boek op een pagina getoond kunnen wo
+Ook had ik een schets op gemaakt hoe de details van een enkel boek op een pagina getoond kunnen worden.
+
 <img width="540" alt="Schermafbeelding 2023-03-16 om 14 46 49" src="https://user-images.githubusercontent.com/89298385/225636922-56c58e71-db06-4454-9145-3a91a49e89ae.png">
-rden.
 
 
 Tot slot heb ik naast diverse schetsen een mobiel figma ontwerp gebouwd.  
