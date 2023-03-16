@@ -71,6 +71,26 @@ De detailpagina laadt de informatie van een boek op de volgende manier in.
 	</section>
 ``` 
 
+Ik heb met node de url opgedeeld in variabelen.
+
+```js
+// Opdeling de URL
+const url = "https://zoeken.oba.nl/api/v1/search/";
+const urlSearch = "?q=";
+const urlDefault = "boek";
+const urlKey =
+	"&authorization=1e19898c87464e239192c8bfe422f280";
+const urlOutput = "&refine=true&output=json";
+```
+De url bracht ik daarna samen in een variabel genaamd `booksUrl`. 
+Met een camelCase opmaak. 
+
+```js
+const booksUrl =
+	url + urlSearch + urlDefault + urlKey + urlOutput;
+```
+
+
 ## Integreren
 Voor het integreren heb ik mijn site op Cyclic geüpload. 
 
