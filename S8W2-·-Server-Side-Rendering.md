@@ -78,3 +78,5 @@ async function fetchJson(url, payload = {}) {
 Deze code bevat een functie die je kunt gebruiken om JSON-gegevens op te halen van een bepaalde url.
 
 Ik ben trots dat ik Danique heb weten te helpen. 
+
+Tot slot kregen we die dag ook een presentatie door alle tweedejaars studenten. Zij liepen stage momenteel en lieten zien waar zij mee bezig waren. Mooie projecten wat ze presenteerde en een enkeling was zelfs state-of-the-art te noemen. 
