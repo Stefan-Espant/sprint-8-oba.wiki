@@ -53,3 +53,10 @@ Vandaag heb ik de laatste documentatie afgerond. Zo heb ik de Readme opgemaakt e
 ## Retrospect
 > vrijdag 17 maart 2023
 
+De retrospect begonnen we met een workshop. Ook mocht ik voor de tribe vertellen hoe de Girl talk was. 
+Ik was de enige student en vertelde wat er was vertelt en door wie. Dit waren geen onbekende omdat veel docenten van hun gehoord hadden. 
+
+<img width="360" alt="Schermafbeelding 2023-04-03 om 12 07 00" src="https://user-images.githubusercontent.com/89298385/229479858-a521fb71-e127-4445-91ed-5bb8f4094501.png">
+
+
+
